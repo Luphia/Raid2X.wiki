@@ -1,6 +1,6 @@
 # Initial
-* blockSize = 200 * 1024
 * n = [fileSize]
+* b = [blockSize] // default: 200 * 1024
 * np = n < 3? 3: n + ((n + 1) % 2)
 * while ([fileSize] < np) file zerofill
 
