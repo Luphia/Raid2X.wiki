@@ -8,7 +8,7 @@
 ```file
 [## 1 ##][## 2 ##][## 3 ##][## 4 ##][## 5 ##][## 6 ##]
 ```
-- File Body: 1 ~ N Bytes
+- Shard Body: 1 ~ N Bytes
 - Slice Order: 4 Bytes
 - Slice Count: 4 Bytes
 - Cost: 1 Byte || 0 Byte
