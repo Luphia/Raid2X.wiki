@@ -6,9 +6,11 @@
 
 # Data Block
 ```file
-[block size]|[file size]|[slice number]|[method]|[file id]\r\n[file body]
+[#1][#2][#3][#4][#5][#6]
 ```
-```file
-200|13283|1|2x|a1b2c3d4
-ooxxooxxooxxooxoxxxoxxx
-```
+- File Body: 1 ~ N Bytes
+- Slice Order: 4 Bytes
+- Slice Count: 4 Bytes
+- Cost: 1 Byte || 0 Byte
+- Owner: 8 Bytes || 0 Byte
+- Hashcash: M Bytes || 0 Byte
