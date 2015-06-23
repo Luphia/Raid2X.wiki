@@ -6,7 +6,7 @@
 
 # Data Block
 ```file
-[#1][#2][#3][#4][#5][#6]
+[## 1 ##][## 2 ##][## 3 ##][## 4 ##][## 5 ##][## 6 ##]
 ```
 - File Body: 1 ~ N Bytes
 - Slice Order: 4 Bytes
